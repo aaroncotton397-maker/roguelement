@@ -1,0 +1,59 @@
+{
+  "name": "Application",
+  "type": "object",
+  "properties": {
+    "callsign": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "discord": {
+      "type": "string"
+    },
+    "age": {
+      "type": "number"
+    },
+    "timezone": {
+      "type": "string"
+    },
+    "experience": {
+      "type": "string",
+      "description": "Previous milsim/tactical gaming experience"
+    },
+    "preferred_role": {
+      "type": "string",
+      "enum": [
+        "Rifleman",
+        "Grenadier",
+        "Marksman",
+        "Medic",
+        "Engineer",
+        "Team Lead"
+      ]
+    },
+    "availability": {
+      "type": "string"
+    },
+    "why_join": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "approved",
+        "rejected"
+      ],
+      "default": "pending"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "callsign",
+    "email",
+    "discord"
+  ]
+}

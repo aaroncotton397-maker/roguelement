@@ -1,0 +1,43 @@
+{
+  "name": "MediaPost",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "screenshot",
+        "video",
+        "clip"
+      ],
+      "default": "screenshot"
+    },
+    "url": {
+      "type": "string",
+      "description": "Media URL"
+    },
+    "thumbnail_url": {
+      "type": "string"
+    },
+    "operation_name": {
+      "type": "string"
+    },
+    "author_callsign": {
+      "type": "string"
+    },
+    "likes": {
+      "type": "number",
+      "default": 0
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "title",
+    "url"
+  ]
+}

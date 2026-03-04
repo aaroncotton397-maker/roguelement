@@ -1,0 +1,80 @@
+{
+  "name": "Member",
+  "type": "object",
+  "properties": {
+    "callsign": {
+      "type": "string",
+      "description": "Player callsign/gamertag"
+    },
+    "rank": {
+      "type": "string",
+      "enum": [
+        "Recruit",
+        "Private",
+        "Corporal",
+        "Sergeant",
+        "Staff Sergeant",
+        "Lieutenant",
+        "Captain",
+        "Major",
+        "Commander"
+      ],
+      "default": "Recruit"
+    },
+    "unit": {
+      "type": "string",
+      "enum": [
+        "Alpha",
+        "Bravo",
+        "Charlie",
+        "Delta",
+        "Command"
+      ],
+      "default": "Alpha"
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "Rifleman",
+        "Grenadier",
+        "Marksman",
+        "Medic",
+        "Engineer",
+        "Team Lead",
+        "Squad Lead",
+        "Platoon Lead"
+      ],
+      "default": "Rifleman"
+    },
+    "avatar_url": {
+      "type": "string"
+    },
+    "joined_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "operations_count": {
+      "type": "number",
+      "default": 0
+    },
+    "bio": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "inactive",
+        "on_leave"
+      ],
+      "default": "active"
+    },
+    "user_email": {
+      "type": "string",
+      "description": "Linked user email"
+    }
+  },
+  "required": [
+    "callsign"
+  ]
+}
